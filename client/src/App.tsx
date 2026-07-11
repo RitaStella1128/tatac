@@ -9,6 +9,7 @@ import { LanguageProvider } from "./contexts/LanguageContext";
 import Home from "./pages/Home";
 import History from "./pages/History";
 import Edit from "./pages/Edit";
+import Landing from "./pages/Landing";
 
 function Router() {
   return (
@@ -16,6 +17,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/history" component={History} />
       <Route path="/edit/:id" component={Edit} />
+      <Route path="/about" component={Landing} />
       <Route component={NotFound} />
     </Switch>
   );

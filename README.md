@@ -2,7 +2,7 @@
 
 Reflex Input Memo App for instant thought capture.
 
-Live: https://tatac.vercel.app/
+Live: https://tatac.ritastella.com/
 
 [English](#english) | [日本語](#日本語)
 
@@ -15,7 +15,7 @@ TATAC is a lightweight memo app for capturing thoughts quickly.
 It focuses on low-friction input and local-first storage.
 
 ### Live Demo
-https://tatac.vercel.app/
+https://tatac.ritastella.com/
 
 ### Features
 - Fast memo input on the home screen
@@ -84,7 +84,7 @@ TATACは、思考を素早く記録するためのメモアプリです。
 メモはブラウザの `localStorage` に保存されます。
 
 ### 公開URL
-https://tatac.vercel.app/
+https://tatac.ritastella.com/
 
 ### 主な機能
 - 高速入力
