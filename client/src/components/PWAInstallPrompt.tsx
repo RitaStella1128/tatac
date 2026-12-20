@@ -15,7 +15,12 @@ export interface PWAInstallPromptHandle {
   open: () => void;
 }
 
-export const PWAInstallPrompt = forwardRef<PWAInstallPromptHandle>((_, ref) => {
+interface PWAInstallPromptProps {
+  /** 画面下部の保存ボタンと重なる間、バナーを一時的に隠す */
+  hideBanner?: boolean;
+}
+
+export const PWAInstallPrompt = forwardRef<PWAInstallPromptHandle, PWAInstallPromptProps>(({ hideBanner = false }, ref) => {
   const { t } = useLanguage();
   const isMobile = useIsMobile();
   const [isPWA, setIsPWA] = useState(false);
@@ -116,7 +121,7 @@ export const PWAInstallPrompt = forwardRef<PWAInstallPromptHandle>((_, ref) => {
 
       {/* Mobile Bottom Banner */}
       <AnimatePresence>
-        {showBanner && isMobile && (
+        {showBanner && isMobile && !hideBanner && (
           <motion.div
             initial={{ y: 100 }}
             animate={{ y: 0 }}

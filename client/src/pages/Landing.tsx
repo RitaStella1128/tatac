@@ -140,7 +140,7 @@ export default function Landing() {
       <header className="border-b border-[#d7d7d7]">
         <div className={`${container} flex h-16 items-center justify-between`}>
           <span className="flex items-center gap-2 text-[17px] font-bold tracking-normal">
-            <img src="/images/icon-tatac-generated.png" alt="" width={32} height={32} className="h-8 w-8" />
+            <img src="/images/icon-tatac-96.png" alt="" width={32} height={32} className="h-8 w-8" />
             TATAC
           </span>
           <nav className="flex items-center gap-6 text-base">

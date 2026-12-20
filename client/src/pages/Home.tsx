@@ -44,13 +44,6 @@ export default function Home() {
     if (textareaRef.current) {
       textareaRef.current.focus();
     }
-
-    // Show description on first visit
-    const hasVisited = localStorage.getItem("tatac_visited");
-    if (!hasVisited) {
-      setIsDescriptionOpen(true);
-      localStorage.setItem("tatac_visited", "true");
-    }
   }, []);
 
   useEffect(() => {
@@ -180,7 +173,7 @@ export default function Home() {
           {/* H1 for SEO, styled as logo */}
           <h1 className="flex items-center gap-2 font-black text-lg tracking-tight uppercase select-none cursor-default">
             <img
-              src="/images/icon-tatac-generated.png"
+              src="/images/icon-tatac-96.png"
               alt="TATAC app icon"
               className="w-8 h-8 rounded-none"
             />
@@ -293,7 +286,7 @@ export default function Home() {
         onClose={() => setIsDescriptionOpen(false)} 
       />
       
-      <PWAInstallPrompt ref={pwaPromptRef} />
+      <PWAInstallPrompt ref={pwaPromptRef} hideBanner={showMobileSaveButton} />
     </div>
   );
 }
